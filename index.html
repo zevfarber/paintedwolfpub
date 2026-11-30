@@ -890,6 +890,8 @@ h2{font-family:var(--display);font-weight:400;font-size:clamp(2.2rem,5vw,3.2rem)
 /* thrillers */
 .thrillers{padding-block:4rem 3rem}
 .thrillers .label{color:var(--gold-ink)}
+.feature .kicker.byline{display:flex;align-items:center;gap:.5rem;color:var(--gold-ink)}
+.feature .kicker.byline::before{content:"";width:1.6rem;height:1.15rem;flex:none;background:url(images/favicon.png) center/contain no-repeat}
 .feature{display:grid;grid-template-columns:minmax(0,17rem) minmax(0,1fr);gap:2.5rem;align-items:start;margin-top:2.5rem}
 .feature.alt{grid-template-columns:minmax(0,1fr) minmax(0,13rem);margin-top:3.5rem;padding-top:3rem;border-top:1px solid var(--rule)}
 .feature.alt > a{order:2}
@@ -1001,6 +1003,7 @@ footer a.mail{color:var(--ink);text-underline-offset:3px}
     <article class="feature alt">
       <a href="https://www.amazon.com/dp/B0CQW157D3" target="_blank" rel="noopener"><img loading="lazy" decoding="async" class="cover" src="images/doing-what-it-takes.jpg" alt="Cover of Doing What It Takes"></a>
       <div class="text">
+        <p class="kicker byline">Z.I. Farber</p>
         <h3>Doing What It Takes</h3>
         <p class="tag">A reclusive ex-mobster leads his protégé to the top of a local gang.</p>
         <p>Jerry Kaufman was a Jewish gangster in 1950s Bronx. With a gift for strategy and a hard punch, Jerry was a rising star in the Italian mob, when he was betrayed and forced to abandon the life. Now a wheelchair-bound widower in his 90s, Jerry lives in near-isolation in a suburb just outside the Florida Everglades.</p>
